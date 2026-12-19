@@ -275,8 +275,6 @@ MBA – Business Analytics
 
 Interested in SQL, Data Analytics, Business Intelligence, Financial Analytics, and Data-Driven Decision-Making.
 
-**GitHub:** [Add your GitHub profile link]
-
 **LinkedIn:** [Sabuj Some](https://www.linkedin.com/in/sabuj-some-499ab4329/)
 
 ---
